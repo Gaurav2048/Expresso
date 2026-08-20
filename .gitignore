@@ -1,2 +1,6 @@
 /library/node_modules
 /Enterprise/server/node_modules
+/Enterprise/server/.env
+
+/Enterprise/client/node_modules
+/Enterprise/client/.env

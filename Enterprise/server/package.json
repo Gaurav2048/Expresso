@@ -14,8 +14,17 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
+    "@supabase/server": "^1.4.1",
+    "@types/bcrypt": "^6.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@upstash/redis": "^1.38.2",
+    "bcrypt": "^6.0.0",
+    "bullmq": "^6.1.2",
     "dotenv": "^17.4.2",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "ioredis": "^5.11.1",
+    "jsonwebtoken": "^9.0.3",
+    "library": "file:../../library"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",

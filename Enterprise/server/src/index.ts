@@ -1,4 +1,5 @@
 import app from "./app.js";
+import './lib/supabase.js';
 
 
 app.listen(3000, () => {
